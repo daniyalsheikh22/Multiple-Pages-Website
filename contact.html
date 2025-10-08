@@ -7,37 +7,47 @@
 </head>
 <body>
     <nav style="text-align: center;"> <a href="./index.html">Home</a>
-    <a href="./gallery.html">Gallery</a>
+    <a href="./gallery.html">Gallery</a> <a href="./video.html">video</a>
     <a href="./about.html">About</a>
     <a href="./contact.html">Contact</a></nav>
-    <h1>Contact For More Info:</h1>
-    <h3>For Contact:</h3>
-    <table>
-        <form action="./index.html">
-            
-         <tr><TD><label for="">Username:</label></TD>
-        <TD> <input type="text" name="Username" id="" value="" placeholder="Enter Your Name"></TD></tr>
-        <br>
+    <h2>Contact For Us: </h2>
+    <fieldset style="display:inline; " >
+        <legend>Intrusted in bike Purchasing</legend>
+     <table>
+    <form action=""> 
+       
+            <!-- Form -->
+             <!-- username -->
+           <tr> <td><label for="">Username:</label></td>
+           <td> <input type="text" placeholder="Type Your Text"></td></tr>
+            <br><!-- username end -->
+            <!-- Email -->
+            <tr><td><label for=""> Email:</label></td>
+           <td> <input type="email" placeholder="Type Your Email"></td>
+    
+        </tr><!--email end -->
+            <tr>
+                <td><legend>Address:</legend></td>
+                <td><textarea name="" id="" placeholder="Type Your Address"></textarea>
+            </td>
+        </tr>
         <tr>
-            <td><label for="">Email:</label></td>
-            <td><input type="Email" name="Email" placeholder="Enter Your Email"></td>
-            <br>
-            <tr>
-                <td><label for="">Adderess:</label></td>
-                <td><textarea name="" id="" placeholder="Enter Your Adderess"></textarea> </td>
-            </tr>
-            <tr>
-                <td><label for="">Gender:</label></td>
-                <td><input type="radio" name="gender" value="color" id="gender">male
-                
-                <input type="radio" name="gender" value="color" id="gender">Female </td>
-            </tr>
-            <tr>
-                <td><input type="button" value="submit"></td>
-            </tr>
-            
-            Gmail:daniyalalam826@gmail.com <br>
-            Cell:+923228287805
+          <td><label for="">Gender:</label></td>
+          <td>
+            <input type="radio" name="gender" value="color" id="gender" />male
+
+            <input type="radio" name="gender" value="color" id="gender" />Female
+          </td>
+        </tr>
+        <tr>
+            <td><legend>Commint:</legend></td>
+        <td><textarea placeholder="Type Your Commint"></textarea></td>
+        </tr>
+           <tr><TD> <button>Submit</button></TD></tr>
+        
+    </form>
+    </table>
+    </fieldset>
     
 </body>
 </html>
